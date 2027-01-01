@@ -39,5 +39,5 @@ qa-project-Urban-Routes-es/
 ### 1. Clonar el repositorio
 
 ```bash
-git clone git@github.com:Pepetrueno-desing/qa-project-Urban-Routes-es.git
+git clone https://github.com/juanmendoza-qa/qa-project-Urban-Routes-es.git
 cd qa-project-Urban-Routes-es
